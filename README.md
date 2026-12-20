@@ -1,6 +1,6 @@
 # k-os-service
 
-K1070 · 服务控制接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1070 · 服务控制接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 系统服务控制接口模型，区分权限缺失、服务管理器不可用与运行/停止/失败三态快照。
 
@@ -11,7 +11,7 @@ K1070 · 服务控制接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import os_service;`：
 
 ```sh
-k add kense-labs/k-os-service --version "^0.1.0"
+k add kense-labs/k-os-service --version "^0.1.1"
 k lock
 k audit
 ```
