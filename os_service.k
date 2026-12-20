@@ -1,7 +1,7 @@
 namespace os_service;
 
 import std;
-import .internal.core;
+import .internal.os_service_core;
 
 struct ServiceSnapshot {
     ok:      bool = false,
@@ -27,5 +27,5 @@ fn service_status(manager_up: bool, has_perm: bool, raw_state: i64) -> ServiceSn
     if raw_state < 1 || raw_state > 4 {
         return ServiceSnapshot { ok: false, rc: 3, .. };
     }
-    return ServiceSnapshot { ok: true, rc: 0, state: raw_state, healthy: core::state_healthy(raw_state) };
+    return ServiceSnapshot { ok: true, rc: 0, state: raw_state, healthy: os_service_core::state_healthy(raw_state) };
 }

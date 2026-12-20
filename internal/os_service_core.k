@@ -1,4 +1,4 @@
-namespace core;
+namespace os_service_core;
 
 import std;
 
