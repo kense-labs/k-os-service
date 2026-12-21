@@ -10,14 +10,14 @@ struct ServiceSnapshot {
     healthy: bool = false,
 }
 
-fn service_diagnostic(rc: i64) -> const u8[:] {
+inline fn service_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "service manager unavailable"; }
     if rc == 2 { return "permission denied querying service"; }
     return "invalid service state code";
 }
 
-fn service_status(manager_up: bool, has_perm: bool, raw_state: i64) -> ServiceSnapshot {
+inline fn service_status(manager_up: bool, has_perm: bool, raw_state: i64) -> ServiceSnapshot {
     if !manager_up {
         return ServiceSnapshot { ok: false, rc: 1, .. };
     }
